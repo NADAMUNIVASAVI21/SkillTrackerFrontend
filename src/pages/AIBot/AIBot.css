@@ -9,6 +9,24 @@
   padding-top: 60px;
 }
 
+.fallback-message {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffe69c;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.fallback-label {
+  display: inline-block;
+  margin: 8px 0;
+  color: #b7791f;
+  font-size: 12px;
+  font-weight: 600;
+}
+
 /* MAIN WHITE BOX */
 .ai-box {
   width: 650px;
